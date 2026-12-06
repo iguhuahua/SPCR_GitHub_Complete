@@ -1,0 +1,73 @@
+{
+  "AST_identical_core_modules": [
+    "rosr.py",
+    "regression.py",
+    "meanfield.py",
+    "pair_stage.py",
+    "signal_lasso_baseline.py",
+    "sindy_baseline.py",
+    "random_utils.py",
+    "topology.py",
+    "models.py"
+  ],
+  "unchanged_dispatcher_helper_functions": [
+    "_array_edges",
+    "_array_triplets",
+    "_attach_parameter_metrics",
+    "_empty_edges",
+    "_empty_triplets",
+    "_fit_fixed_pair_weights",
+    "_fixed_low_residual",
+    "_global_triplet_shortlist",
+    "_joint_nnls_balanced",
+    "_model_residual",
+    "_nrmse",
+    "_partial_mf_triplet_shortlist",
+    "_prepare_trial",
+    "_result",
+    "_solve_joint_nnls",
+    "_strict_joint_signal_lasso",
+    "_triplet_by_node"
+  ],
+  "numerically_unchanged_case_records": 740,
+  "regenerated_tables": {
+    "main_replicates.csv": {
+      "rows": 120,
+      "numeric_cells_checked": 1680
+    },
+    "no_structure_feedback.csv": {
+      "rows": 30,
+      "numeric_cells_checked": 90
+    },
+    "noise_summary.csv": {
+      "rows": 21,
+      "numeric_cells_checked": 483
+    },
+    "sample_size_replicates.csv": {
+      "rows": 210,
+      "numeric_cells_checked": 1470
+    },
+    "coverage_summary.csv": {
+      "rows": 21,
+      "numeric_cells_checked": 357
+    },
+    "cross_topology_replicates.csv": {
+      "rows": 200,
+      "numeric_cells_checked": 1600
+    },
+    "calibration_history.csv": {
+      "rows": 270,
+      "numeric_cells_checked": 810
+    }
+  },
+  "regenerated_candidate_tables": {
+    "rows": 18,
+    "numeric_cells_checked": 738
+  },
+  "fresh_numerical_tests": {
+    "tiny_weighted_forward_checks": "passed",
+    "four_representative_cases": "passed",
+    "measured_data_API_comparison": "passed",
+    "full_ten_seed_experiment_rerun": "not performed; selected-case regression scope"
+  }
+}

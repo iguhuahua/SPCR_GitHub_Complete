@@ -1,0 +1,62 @@
+[
+  {
+    "figure": "parameter_structure_feedback",
+    "width_mm": 180.0,
+    "height_mm": 183,
+    "axis_font_pt": 9.5,
+    "tick_font_pt": 8.5,
+    "legend_font_pt": 8.5,
+    "panel_font_pt": 10,
+    "text_outside_canvas": [],
+    "legend_over_plot_axes": [],
+    "clipped_errorbars": []
+  },
+  {
+    "figure": "main_recovery",
+    "width_mm": 180.0,
+    "height_mm": 128,
+    "axis_font_pt": 9.5,
+    "tick_font_pt": 8.5,
+    "legend_font_pt": 8.5,
+    "panel_font_pt": 10,
+    "text_outside_canvas": [],
+    "legend_over_plot_axes": [],
+    "clipped_errorbars": []
+  },
+  {
+    "figure": "noise_sample_size",
+    "width_mm": 180.0,
+    "height_mm": 143,
+    "axis_font_pt": 9.5,
+    "tick_font_pt": 8.5,
+    "legend_font_pt": 8.5,
+    "panel_font_pt": 10,
+    "text_outside_canvas": [],
+    "legend_over_plot_axes": [],
+    "clipped_errorbars": []
+  },
+  {
+    "figure": "perturbation_coverage",
+    "width_mm": 180.0,
+    "height_mm": 83,
+    "axis_font_pt": 9.5,
+    "tick_font_pt": 8.5,
+    "legend_font_pt": 8.5,
+    "panel_font_pt": 10,
+    "text_outside_canvas": [],
+    "legend_over_plot_axes": [],
+    "clipped_errorbars": []
+  },
+  {
+    "figure": "cross_topology",
+    "width_mm": 180.0,
+    "height_mm": 157,
+    "axis_font_pt": 9.5,
+    "tick_font_pt": 8.5,
+    "legend_font_pt": 8.5,
+    "panel_font_pt": 10,
+    "text_outside_canvas": [],
+    "legend_over_plot_axes": [],
+    "clipped_errorbars": []
+  }
+]

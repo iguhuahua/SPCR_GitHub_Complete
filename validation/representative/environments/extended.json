@@ -1,0 +1,38 @@
+{
+  "suite": "extended",
+  "source_fingerprint": "f57b78dc57729189674e3940b9e7dd5f0738c774426650d9d7f653c914c5eb0f",
+  "source_hashes": {
+    "src/spcr/__init__.py": "1732ea11efbcbe51ce086da8487d5a5226f06db0048ed8b2c482bd55430278e3",
+    "src/spcr/__main__.py": "f38fd2f2c920c29c828645e87ed64743d567aaaef7fba7a15d2c7d7f8094f91f",
+    "src/spcr/api.py": "7c9dcfde3d952bcf1008afdebb468a2aab129fee88f336e9eea4945307d00b19",
+    "src/spcr/cli.py": "440794fa1cda3194875f9391c6ea149c83b01f1cca1222ae0d170e40fe0a03b6",
+    "src/spcr/config.py": "740e3add51177715e3d8c3bd7ac537c64bdd6bbd34dc324c75f38afcbe6538a6",
+    "src/spcr/experiments/__init__.py": "64e615d58b91e9bf92d478658e760949ef9ae76fbc13271966be4c8ec3edf39e",
+    "src/spcr/experiments/candidate_summary.py": "562d3b15cd23d1b73e29c2143df87ea9a73dcce34e15fb436cc31b7e0a45d419",
+    "src/spcr/experiments/candidate_weight.py": "e5512c3ff45a0bfe4109cd8b191a8c70dfdbd787d9989189c6dd1be180dd5592",
+    "src/spcr/experiments/extended.py": "9527dba440c34c4214aba95cad82aa5b6ff5111211dac83db2d757d7bae11071",
+    "src/spcr/experiments/extended_summary.py": "cd6d6f7ea993295fd0d8881f8ee9b33765eb41b6f50cbcb583cc1e93ffe5107e",
+    "src/spcr/experiments/main.py": "3f5f16a41b46de7b126bfe35ed5fbead7fe5bb0295074c3076fe8a13cb539928",
+    "src/spcr/experiments/protocol.py": "ae15314705b73830814f1ff65a1ea939dc1034a2bcfb18d04f2129f8cf287888",
+    "src/spcr/meanfield.py": "d8fb5a9bd3b57b359e07aadf8ee8a50531c103c4cc62c4f6f4a171d4f2ec59c3",
+    "src/spcr/models.py": "007e3a0649a5ad04c8cefee49e7f9604d4006df623cc100cce7b6a1b6c8a00c5",
+    "src/spcr/pair_stage.py": "609eb23a708dc9a81ebb3aa94f31b04d0ca13208b6317b25f21272090646d098",
+    "src/spcr/paper_suite.py": "410500ee23b44b105ade240f4b31e10ae9cddf3487003eee6bf5ba5a3f40ff78",
+    "src/spcr/random_utils.py": "ad6d2df215b930ce491f6f84e8e7fb1be6685aa07076db78e280f6e09a5c084b",
+    "src/spcr/regression.py": "f9a1b7d8e912c69ab0ae61f7da1fe3b7964d1f83758af3d1ff51f1e18f078727",
+    "src/spcr/rosr.py": "44237b0c3b24bcebc56315cd2a67ebf223e436eaaaf7f41869a15447c83967e9",
+    "src/spcr/signal_lasso_baseline.py": "f95458b422814364f71a63d03627b89ec223e507e8f0d3f7744d01ec7920ec9e",
+    "src/spcr/sindy_baseline.py": "b623b47ca9976c72d3305030f2f854a2fafcd43c76d7b362dfa23cc017024536",
+    "src/spcr/steady_state.py": "86c229131c0a7c7fa104a90c2cc1b5fac1279aa282dea01e62be30fec4e101e0",
+    "src/spcr/summary.py": "02869b8332b6a469e3d14bdadd6a041bdc1f0580965b6c815fd49395eca0a8c7",
+    "src/spcr/topology.py": "c6a4893b5c0908edb0be59470dddb9cde3ce8efb51df460bcd7ba66aae4b85eb",
+    "data/semi_real/contact-high-school.json": "b89a7eb38e4dd2a56be0ab6ab128f0519d88b24e4c2df23811b681b469992443"
+  },
+  "environment": {
+    "python": "3.8.13",
+    "numpy": "1.24.4",
+    "scipy": "1.10.1",
+    "networkx": "3.1"
+  },
+  "workers": 1
+}

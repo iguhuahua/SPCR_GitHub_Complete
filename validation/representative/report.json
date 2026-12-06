@@ -1,0 +1,1236 @@
+{
+  "scope": "four representative paper cases; not the full experiment suite",
+  "cases": [
+    {
+      "suite": "main",
+      "case": "BA_2026",
+      "passed": true,
+      "checks": [
+        {
+          "field": "SPCR.f1_3",
+          "reference": 0.8735632183908046,
+          "rerun": 0.8735632183908046,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.precision_3",
+          "reference": 0.95,
+          "rerun": 0.95,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.recall_3",
+          "reference": 0.8085106382978723,
+          "rerun": 0.8085106382978723,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.TP_3",
+          "reference": 38,
+          "rerun": 38,
+          "absolute_difference": 0
+        },
+        {
+          "field": "SPCR.FP_3",
+          "reference": 2,
+          "rerun": 2,
+          "absolute_difference": 0
+        },
+        {
+          "field": "SPCR.FN_3",
+          "reference": 9,
+          "rerun": 9,
+          "absolute_difference": 0
+        },
+        {
+          "field": "SPCR.E3_hat",
+          "reference": 40,
+          "rerun": 40,
+          "absolute_difference": 0
+        },
+        {
+          "field": "SPCR.baseline_error",
+          "reference": 0.005209778641121815,
+          "rerun": 0.005209778641121815,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.B_error",
+          "reference": 0.0006425644325492863,
+          "rerun": 0.0006425644325492863,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.w2_error",
+          "reference": 0.08254074434640561,
+          "rerun": 0.08254074434640561,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.w3_error",
+          "reference": 0.4653228580257928,
+          "rerun": 0.4653228580257928,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.f1_3",
+          "reference": 0.4954128440366973,
+          "rerun": 0.4954128440366973,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.precision_3",
+          "reference": 0.43548387096774194,
+          "rerun": 0.43548387096774194,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.recall_3",
+          "reference": 0.574468085106383,
+          "rerun": 0.574468085106383,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.TP_3",
+          "reference": 27,
+          "rerun": 27,
+          "absolute_difference": 0
+        },
+        {
+          "field": "NNLS.FP_3",
+          "reference": 35,
+          "rerun": 35,
+          "absolute_difference": 0
+        },
+        {
+          "field": "NNLS.FN_3",
+          "reference": 20,
+          "rerun": 20,
+          "absolute_difference": 0
+        },
+        {
+          "field": "NNLS.E3_hat",
+          "reference": 62,
+          "rerun": 62,
+          "absolute_difference": 0
+        },
+        {
+          "field": "NNLS.baseline_error",
+          "reference": 0.20514318477781043,
+          "rerun": 0.20514318477781043,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.B_error",
+          "reference": 0.005033779877825495,
+          "rerun": 0.005033779877825495,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.w2_error",
+          "reference": 0.7647680823644424,
+          "rerun": 0.7647680823644424,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.w3_error",
+          "reference": 2.4930196903033286,
+          "rerun": 2.4930196903033286,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.f1_3",
+          "reference": 0.4954128440366973,
+          "rerun": 0.4954128440366973,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.precision_3",
+          "reference": 0.43548387096774194,
+          "rerun": 0.43548387096774194,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.recall_3",
+          "reference": 0.574468085106383,
+          "rerun": 0.574468085106383,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.TP_3",
+          "reference": 27,
+          "rerun": 27,
+          "absolute_difference": 0
+        },
+        {
+          "field": "Signal Lasso.FP_3",
+          "reference": 35,
+          "rerun": 35,
+          "absolute_difference": 0
+        },
+        {
+          "field": "Signal Lasso.FN_3",
+          "reference": 20,
+          "rerun": 20,
+          "absolute_difference": 0
+        },
+        {
+          "field": "Signal Lasso.E3_hat",
+          "reference": 62,
+          "rerun": 62,
+          "absolute_difference": 0
+        },
+        {
+          "field": "Signal Lasso.baseline_error",
+          "reference": 0.20897419765534092,
+          "rerun": 0.20897419765534092,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.B_error",
+          "reference": 0.004352197214092746,
+          "rerun": 0.004352197214092746,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.w2_error",
+          "reference": 0.7658060552704972,
+          "rerun": 0.7658060552704972,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.w3_error",
+          "reference": 2.4026457090896325,
+          "rerun": 2.4026457090896325,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.f1_3",
+          "reference": 0.4536082474226804,
+          "rerun": 0.4536082474226804,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.precision_3",
+          "reference": 0.44,
+          "rerun": 0.44,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.recall_3",
+          "reference": 0.46808510638297873,
+          "rerun": 0.46808510638297873,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.TP_3",
+          "reference": 22,
+          "rerun": 22,
+          "absolute_difference": 0
+        },
+        {
+          "field": "SINDy.FP_3",
+          "reference": 28,
+          "rerun": 28,
+          "absolute_difference": 0
+        },
+        {
+          "field": "SINDy.FN_3",
+          "reference": 25,
+          "rerun": 25,
+          "absolute_difference": 0
+        },
+        {
+          "field": "SINDy.E3_hat",
+          "reference": 50,
+          "rerun": 50,
+          "absolute_difference": 0
+        },
+        {
+          "field": "SINDy.baseline_error",
+          "reference": 0.011194253297340452,
+          "rerun": 0.011194253297340452,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.B_error",
+          "reference": 0.0008984167127430442,
+          "rerun": 0.0008984167127430442,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.w2_error",
+          "reference": 0.15240058119082286,
+          "rerun": 0.15240058119082286,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.w3_error",
+          "reference": 0.7423102078776264,
+          "rerun": 0.7423102078776264,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "refit.joint.w3_error",
+          "reference": 0.4653214084516981,
+          "rerun": 0.4653214084516981,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "refit.fixed.w3_error",
+          "reference": 1.3032050488605276,
+          "rerun": 1.3032050488605276,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "no_structure_feedback.f1_3",
+          "reference": 0.8470588235294116,
+          "rerun": 0.8470588235294116,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "no_structure_feedback.precision_3",
+          "reference": 0.9473684210526315,
+          "rerun": 0.9473684210526315,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "no_structure_feedback.recall_3",
+          "reference": 0.7659574468085106,
+          "rerun": 0.7659574468085106,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "no_structure_feedback.TP_3",
+          "reference": 36,
+          "rerun": 36,
+          "absolute_difference": 0
+        },
+        {
+          "field": "no_structure_feedback.FP_3",
+          "reference": 2,
+          "rerun": 2,
+          "absolute_difference": 0
+        },
+        {
+          "field": "no_structure_feedback.FN_3",
+          "reference": 11,
+          "rerun": 11,
+          "absolute_difference": 0
+        },
+        {
+          "field": "no_structure_feedback.E3_hat",
+          "reference": 38,
+          "rerun": 38,
+          "absolute_difference": 0
+        },
+        {
+          "field": "no_structure_feedback.baseline_error",
+          "reference": 0.006680123748872133,
+          "rerun": 0.006680123748872133,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "no_structure_feedback.B_error",
+          "reference": 0.0006354895674626215,
+          "rerun": 0.0006354895674626215,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "no_structure_feedback.w2_error",
+          "reference": 0.10038960708825806,
+          "rerun": 0.10038960708825806,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "no_structure_feedback.w3_error",
+          "reference": 0.5078548071408228,
+          "rerun": 0.5078548071408228,
+          "absolute_difference": 0.0
+        }
+      ]
+    },
+    {
+      "suite": "extended",
+      "case": "cross_BA_2026",
+      "passed": true,
+      "checks": [
+        {
+          "field": "SPCR.f1_3",
+          "reference": 0.7692307692307693,
+          "rerun": 0.7692307692307693,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.precision_3",
+          "reference": 0.8235294117647058,
+          "rerun": 0.8235294117647058,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.recall_3",
+          "reference": 0.7216494845360825,
+          "rerun": 0.7216494845360825,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.TP_3",
+          "reference": 70.0,
+          "rerun": 70.0,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.FP_3",
+          "reference": 15.0,
+          "rerun": 15.0,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.FN_3",
+          "reference": 27.0,
+          "rerun": 27.0,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.E3_hat",
+          "reference": 85.0,
+          "rerun": 85.0,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.r0_rmse",
+          "reference": 0.006585062674547832,
+          "rerun": 0.006585062674547832,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.B_abs_error",
+          "reference": 0.00031461648402453246,
+          "rerun": 0.00031461648402453246,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.sigma2_abs_error",
+          "reference": 0.00013914130782288064,
+          "rerun": 0.00013914130782288064,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.sigma3_abs_error",
+          "reference": 0.0009168980310067625,
+          "rerun": 0.0009168980310067625,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.supports_and_coefficients",
+          "supports_equal": true,
+          "coefficients_aligned_by_parameter_identity": true,
+          "pair_array_order_equal": true,
+          "triple_array_order_equal": true,
+          "maximum_coefficient_difference": 0.0
+        },
+        {
+          "field": "NNLS.f1_3",
+          "reference": 0.4774774774774774,
+          "rerun": 0.4774774774774774,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.precision_3",
+          "reference": 0.424,
+          "rerun": 0.424,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.recall_3",
+          "reference": 0.5463917525773195,
+          "rerun": 0.5463917525773195,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.TP_3",
+          "reference": 53.0,
+          "rerun": 53.0,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.FP_3",
+          "reference": 72.0,
+          "rerun": 72.0,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.FN_3",
+          "reference": 44.0,
+          "rerun": 44.0,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.E3_hat",
+          "reference": 125.0,
+          "rerun": 125.0,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.r0_rmse",
+          "reference": 0.21832098784446588,
+          "rerun": 0.21832098784446588,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.B_abs_error",
+          "reference": 0.004350132528256556,
+          "rerun": 0.004350132528256556,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.sigma2_abs_error",
+          "reference": 0.0011639364536914429,
+          "rerun": 0.0011639364536914429,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.sigma3_abs_error",
+          "reference": 0.023214475678735778,
+          "rerun": 0.023214475678735778,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.supports_and_coefficients",
+          "supports_equal": true,
+          "coefficients_aligned_by_parameter_identity": true,
+          "pair_array_order_equal": true,
+          "triple_array_order_equal": true,
+          "maximum_coefficient_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.f1_3",
+          "reference": 0.44144144144144143,
+          "rerun": 0.44144144144144143,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.precision_3",
+          "reference": 0.392,
+          "rerun": 0.392,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.recall_3",
+          "reference": 0.5051546391752577,
+          "rerun": 0.5051546391752577,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.TP_3",
+          "reference": 49.0,
+          "rerun": 49.0,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.FP_3",
+          "reference": 76.0,
+          "rerun": 76.0,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.FN_3",
+          "reference": 48.0,
+          "rerun": 48.0,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.E3_hat",
+          "reference": 125.0,
+          "rerun": 125.0,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.r0_rmse",
+          "reference": 0.2203846281752042,
+          "rerun": 0.2203846281752042,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.B_abs_error",
+          "reference": 0.004437242802350583,
+          "rerun": 0.004437242802350583,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.sigma2_abs_error",
+          "reference": 0.0005112436093065303,
+          "rerun": 0.0005112436093065303,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.sigma3_abs_error",
+          "reference": 0.01778766624246376,
+          "rerun": 0.01778766624246376,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.supports_and_coefficients",
+          "supports_equal": true,
+          "coefficients_aligned_by_parameter_identity": true,
+          "pair_array_order_equal": true,
+          "triple_array_order_equal": true,
+          "maximum_coefficient_difference": 0.0
+        },
+        {
+          "field": "SINDy.f1_3",
+          "reference": 0.47619047619047616,
+          "rerun": 0.47619047619047616,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.precision_3",
+          "reference": 0.7,
+          "rerun": 0.7,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.recall_3",
+          "reference": 0.36082474226804123,
+          "rerun": 0.36082474226804123,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.TP_3",
+          "reference": 35.0,
+          "rerun": 35.0,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.FP_3",
+          "reference": 15.0,
+          "rerun": 15.0,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.FN_3",
+          "reference": 62.0,
+          "rerun": 62.0,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.E3_hat",
+          "reference": 50.0,
+          "rerun": 50.0,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.r0_rmse",
+          "reference": 0.01597054021370513,
+          "rerun": 0.01597054021370513,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.B_abs_error",
+          "reference": 0.0004930913762843936,
+          "rerun": 0.0004930913762843936,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.sigma2_abs_error",
+          "reference": 9.023720820976189e-05,
+          "rerun": 9.023720820976189e-05,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.sigma3_abs_error",
+          "reference": 0.001298051893633672,
+          "rerun": 0.001298051893633672,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.supports_and_coefficients",
+          "supports_equal": true,
+          "coefficients_aligned_by_parameter_identity": true,
+          "pair_array_order_equal": true,
+          "triple_array_order_equal": true,
+          "maximum_coefficient_difference": 0.0
+        }
+      ]
+    },
+    {
+      "suite": "candidate-weight",
+      "case": "BA_2026_homogeneous",
+      "passed": true,
+      "checks": [
+        {
+          "field": "SPCR.f1_3",
+          "reference": 0.8735632183908046,
+          "rerun": 0.8735632183908046,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.precision_3",
+          "reference": 0.95,
+          "rerun": 0.95,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.recall_3",
+          "reference": 0.8085106382978723,
+          "rerun": 0.8085106382978723,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.TP_3",
+          "reference": 38,
+          "rerun": 38,
+          "absolute_difference": 0
+        },
+        {
+          "field": "SPCR.FP_3",
+          "reference": 2,
+          "rerun": 2,
+          "absolute_difference": 0
+        },
+        {
+          "field": "SPCR.FN_3",
+          "reference": 9,
+          "rerun": 9,
+          "absolute_difference": 0
+        },
+        {
+          "field": "SPCR.E3_hat",
+          "reference": 40,
+          "rerun": 40,
+          "absolute_difference": 0
+        },
+        {
+          "field": "SPCR.baseline_error",
+          "reference": 0.0052097786411225535,
+          "rerun": 0.005209778641121815,
+          "absolute_difference": 7.381248390281314e-16
+        },
+        {
+          "field": "SPCR.B_error",
+          "reference": 0.0006425644325460667,
+          "rerun": 0.0006425644325492863,
+          "absolute_difference": 3.219646771412954e-15
+        },
+        {
+          "field": "SPCR.w2_error",
+          "reference": 0.08254074434640728,
+          "rerun": 0.08254074434640572,
+          "absolute_difference": 1.5543122344752192e-15
+        },
+        {
+          "field": "SPCR.w3_error",
+          "reference": 0.4653228580257912,
+          "rerun": 0.46532285802579293,
+          "absolute_difference": 1.7208456881689926e-15
+        },
+        {
+          "field": "SPCR.closed_recall",
+          "reference": 0.6956521739130435,
+          "rerun": 0.6956521739130435,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.nonclosed_recall",
+          "reference": 0.9166666666666666,
+          "rerun": 0.9166666666666666,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.weakest_quartile_recall",
+          "reference": 0.8085106382978723,
+          "rerun": 0.8085106382978723,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.supports_and_coefficients",
+          "supports_equal": true,
+          "coefficients_aligned_by_parameter_identity": true,
+          "pair_array_order_equal": true,
+          "triple_array_order_equal": true,
+          "maximum_coefficient_difference": 5.551115123125783e-15
+        },
+        {
+          "field": "Closed-only.f1_3",
+          "reference": 0.4444444444444444,
+          "rerun": 0.4444444444444444,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Closed-only.precision_3",
+          "reference": 0.875,
+          "rerun": 0.875,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Closed-only.recall_3",
+          "reference": 0.2978723404255319,
+          "rerun": 0.2978723404255319,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Closed-only.TP_3",
+          "reference": 14,
+          "rerun": 14,
+          "absolute_difference": 0
+        },
+        {
+          "field": "Closed-only.FP_3",
+          "reference": 2,
+          "rerun": 2,
+          "absolute_difference": 0
+        },
+        {
+          "field": "Closed-only.FN_3",
+          "reference": 33,
+          "rerun": 33,
+          "absolute_difference": 0
+        },
+        {
+          "field": "Closed-only.E3_hat",
+          "reference": 16,
+          "rerun": 16,
+          "absolute_difference": 0
+        },
+        {
+          "field": "Closed-only.baseline_error",
+          "reference": 0.01436809940836996,
+          "rerun": 0.014368099408369582,
+          "absolute_difference": 3.7816971776294395e-16
+        },
+        {
+          "field": "Closed-only.B_error",
+          "reference": 0.0004949914621438234,
+          "rerun": 0.0004949914621444895,
+          "absolute_difference": 6.661338147750939e-16
+        },
+        {
+          "field": "Closed-only.w2_error",
+          "reference": 0.16463171125006515,
+          "rerun": 0.16463171125006368,
+          "absolute_difference": 1.4710455076283324e-15
+        },
+        {
+          "field": "Closed-only.w3_error",
+          "reference": 0.8642064094783031,
+          "rerun": 0.8642064094783003,
+          "absolute_difference": 2.7755575615628914e-15
+        },
+        {
+          "field": "Closed-only.closed_recall",
+          "reference": 0.5652173913043478,
+          "rerun": 0.5652173913043478,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Closed-only.nonclosed_recall",
+          "reference": 0.041666666666666664,
+          "rerun": 0.041666666666666664,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Closed-only.weakest_quartile_recall",
+          "reference": 0.2978723404255319,
+          "rerun": 0.2978723404255319,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Closed-only.supports_and_coefficients",
+          "supports_equal": true,
+          "coefficients_aligned_by_parameter_identity": true,
+          "pair_array_order_equal": true,
+          "triple_array_order_equal": true,
+          "maximum_coefficient_difference": 5.540706782269922e-15
+        }
+      ]
+    },
+    {
+      "suite": "candidate-weight",
+      "case": "BA_2026_heterogeneous",
+      "passed": true,
+      "checks": [
+        {
+          "field": "SPCR.f1_3",
+          "reference": 0.6236559139784946,
+          "rerun": 0.6236559139784946,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.precision_3",
+          "reference": 0.6304347826086957,
+          "rerun": 0.6304347826086957,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.recall_3",
+          "reference": 0.6170212765957447,
+          "rerun": 0.6170212765957447,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.TP_3",
+          "reference": 29,
+          "rerun": 29,
+          "absolute_difference": 0
+        },
+        {
+          "field": "SPCR.FP_3",
+          "reference": 17,
+          "rerun": 17,
+          "absolute_difference": 0
+        },
+        {
+          "field": "SPCR.FN_3",
+          "reference": 18,
+          "rerun": 18,
+          "absolute_difference": 0
+        },
+        {
+          "field": "SPCR.E3_hat",
+          "reference": 46,
+          "rerun": 46,
+          "absolute_difference": 0
+        },
+        {
+          "field": "SPCR.baseline_error",
+          "reference": 0.01465661450010126,
+          "rerun": 0.01465661450010255,
+          "absolute_difference": 1.2888995426507677e-15
+        },
+        {
+          "field": "SPCR.B_error",
+          "reference": 0.0005936694501762485,
+          "rerun": 0.0005936694501805784,
+          "absolute_difference": 4.3298697960381105e-15
+        },
+        {
+          "field": "SPCR.w2_error",
+          "reference": 0.14275274692151899,
+          "rerun": 0.1427527469215187,
+          "absolute_difference": 2.7755575615628914e-16
+        },
+        {
+          "field": "SPCR.w3_error",
+          "reference": 0.7339198939991787,
+          "rerun": 0.7339198939991755,
+          "absolute_difference": 3.219646771412954e-15
+        },
+        {
+          "field": "SPCR.closed_recall",
+          "reference": 0.43478260869565216,
+          "rerun": 0.43478260869565216,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.nonclosed_recall",
+          "reference": 0.7916666666666666,
+          "rerun": 0.7916666666666666,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.weakest_quartile_recall",
+          "reference": 0.16666666666666666,
+          "rerun": 0.16666666666666666,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SPCR.supports_and_coefficients",
+          "supports_equal": true,
+          "coefficients_aligned_by_parameter_identity": true,
+          "pair_array_order_equal": true,
+          "triple_array_order_equal": true,
+          "maximum_coefficient_difference": 5.995204332975845e-15
+        },
+        {
+          "field": "NNLS.f1_3",
+          "reference": 0.44036697247706424,
+          "rerun": 0.44036697247706424,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.precision_3",
+          "reference": 0.3870967741935484,
+          "rerun": 0.3870967741935484,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.recall_3",
+          "reference": 0.5106382978723404,
+          "rerun": 0.5106382978723404,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.TP_3",
+          "reference": 24,
+          "rerun": 24,
+          "absolute_difference": 0
+        },
+        {
+          "field": "NNLS.FP_3",
+          "reference": 38,
+          "rerun": 38,
+          "absolute_difference": 0
+        },
+        {
+          "field": "NNLS.FN_3",
+          "reference": 23,
+          "rerun": 23,
+          "absolute_difference": 0
+        },
+        {
+          "field": "NNLS.E3_hat",
+          "reference": 62,
+          "rerun": 62,
+          "absolute_difference": 0
+        },
+        {
+          "field": "NNLS.baseline_error",
+          "reference": 0.152784903272345,
+          "rerun": 0.1527849033188771,
+          "absolute_difference": 4.6532083741723795e-11
+        },
+        {
+          "field": "NNLS.B_error",
+          "reference": 0.0022755267174364713,
+          "rerun": 0.00227552635035122,
+          "absolute_difference": 3.670852510850864e-10
+        },
+        {
+          "field": "NNLS.w2_error",
+          "reference": 0.6208077379001291,
+          "rerun": 0.620807737854057,
+          "absolute_difference": 4.607214609819721e-11
+        },
+        {
+          "field": "NNLS.w3_error",
+          "reference": 2.1248382407638933,
+          "rerun": 2.1248383028635485,
+          "absolute_difference": 6.209965519587968e-08
+        },
+        {
+          "field": "NNLS.closed_recall",
+          "reference": 0.34782608695652173,
+          "rerun": 0.34782608695652173,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.nonclosed_recall",
+          "reference": 0.6666666666666666,
+          "rerun": 0.6666666666666666,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.weakest_quartile_recall",
+          "reference": 0.08333333333333333,
+          "rerun": 0.08333333333333333,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "NNLS.supports_and_coefficients",
+          "supports_equal": true,
+          "coefficients_aligned_by_parameter_identity": true,
+          "pair_array_order_equal": false,
+          "triple_array_order_equal": true,
+          "maximum_coefficient_difference": 1.246517110364831e-08
+        },
+        {
+          "field": "Signal Lasso.f1_3",
+          "reference": 0.44036697247706424,
+          "rerun": 0.44036697247706424,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.precision_3",
+          "reference": 0.3870967741935484,
+          "rerun": 0.3870967741935484,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.recall_3",
+          "reference": 0.5106382978723404,
+          "rerun": 0.5106382978723404,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.TP_3",
+          "reference": 24,
+          "rerun": 24,
+          "absolute_difference": 0
+        },
+        {
+          "field": "Signal Lasso.FP_3",
+          "reference": 38,
+          "rerun": 38,
+          "absolute_difference": 0
+        },
+        {
+          "field": "Signal Lasso.FN_3",
+          "reference": 23,
+          "rerun": 23,
+          "absolute_difference": 0
+        },
+        {
+          "field": "Signal Lasso.E3_hat",
+          "reference": 62,
+          "rerun": 62,
+          "absolute_difference": 0
+        },
+        {
+          "field": "Signal Lasso.baseline_error",
+          "reference": 0.15730575961351043,
+          "rerun": 0.1573057596135104,
+          "absolute_difference": 2.7755575615628914e-17
+        },
+        {
+          "field": "Signal Lasso.B_error",
+          "reference": 0.002160936479372655,
+          "rerun": 0.002160936479372655,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.w2_error",
+          "reference": 0.6148951698519,
+          "rerun": 0.6148951698519003,
+          "absolute_difference": 3.3306690738754696e-16
+        },
+        {
+          "field": "Signal Lasso.w3_error",
+          "reference": 2.0121715944685095,
+          "rerun": 2.012171594468509,
+          "absolute_difference": 4.440892098500626e-16
+        },
+        {
+          "field": "Signal Lasso.closed_recall",
+          "reference": 0.34782608695652173,
+          "rerun": 0.34782608695652173,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.nonclosed_recall",
+          "reference": 0.6666666666666666,
+          "rerun": 0.6666666666666666,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.weakest_quartile_recall",
+          "reference": 0.08333333333333333,
+          "rerun": 0.08333333333333333,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "Signal Lasso.supports_and_coefficients",
+          "supports_equal": true,
+          "coefficients_aligned_by_parameter_identity": true,
+          "pair_array_order_equal": true,
+          "triple_array_order_equal": true,
+          "maximum_coefficient_difference": 0.0
+        },
+        {
+          "field": "SINDy.f1_3",
+          "reference": 0.3055555555555556,
+          "rerun": 0.3055555555555556,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.precision_3",
+          "reference": 0.44,
+          "rerun": 0.44,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.recall_3",
+          "reference": 0.23404255319148937,
+          "rerun": 0.23404255319148937,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.TP_3",
+          "reference": 11,
+          "rerun": 11,
+          "absolute_difference": 0
+        },
+        {
+          "field": "SINDy.FP_3",
+          "reference": 14,
+          "rerun": 14,
+          "absolute_difference": 0
+        },
+        {
+          "field": "SINDy.FN_3",
+          "reference": 36,
+          "rerun": 36,
+          "absolute_difference": 0
+        },
+        {
+          "field": "SINDy.E3_hat",
+          "reference": 25,
+          "rerun": 25,
+          "absolute_difference": 0
+        },
+        {
+          "field": "SINDy.baseline_error",
+          "reference": 0.014877089848664673,
+          "rerun": 0.014877089848664626,
+          "absolute_difference": 4.683753385137379e-17
+        },
+        {
+          "field": "SINDy.B_error",
+          "reference": 0.0009339413060013291,
+          "rerun": 0.0009339413060013291,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.w2_error",
+          "reference": 0.16558124025817325,
+          "rerun": 0.1655812402581732,
+          "absolute_difference": 5.551115123125783e-17
+        },
+        {
+          "field": "SINDy.w3_error",
+          "reference": 0.7827592585043501,
+          "rerun": 0.78275925850435,
+          "absolute_difference": 1.1102230246251565e-16
+        },
+        {
+          "field": "SINDy.closed_recall",
+          "reference": 0.21739130434782608,
+          "rerun": 0.21739130434782608,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.nonclosed_recall",
+          "reference": 0.25,
+          "rerun": 0.25,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.weakest_quartile_recall",
+          "reference": 0.08333333333333333,
+          "rerun": 0.08333333333333333,
+          "absolute_difference": 0.0
+        },
+        {
+          "field": "SINDy.supports_and_coefficients",
+          "supports_equal": true,
+          "coefficients_aligned_by_parameter_identity": true,
+          "pair_array_order_equal": true,
+          "triple_array_order_equal": true,
+          "maximum_coefficient_difference": 3.70536934468646e-15
+        }
+      ]
+    }
+  ],
+  "tolerances": {
+    "support_metrics_atol": 1e-12,
+    "other_metrics_and_coefficients_rtol": 1e-06,
+    "other_metrics_and_coefficients_atol": 1e-08
+  },
+  "elapsed_seconds": 25.4324056,
+  "measured_data_API": {
+    "passed": true,
+    "case": "BA_2026_homogeneous",
+    "ground_truth_supplied_to_API": false,
+    "maximum_coefficient_difference": 0.0
+  },
+  "passed": true
+}

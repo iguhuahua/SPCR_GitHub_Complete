@@ -1,0 +1,7 @@
+{
+  "python": "3.12.7",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "workers": 4,
+  "BLAS_threads_per_worker": 1
+}

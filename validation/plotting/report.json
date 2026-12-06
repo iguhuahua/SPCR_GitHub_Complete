@@ -1,0 +1,22 @@
+{
+  "new_full_suite_inference_runs": 0,
+  "reference_case_records": 740,
+  "reference_method_records": 1100,
+  "numerical_source_and_data_files_preserved": 789,
+  "experimental_figures_rendered": [
+    "main_recovery",
+    "parameter_structure_feedback",
+    "noise_sample_size",
+    "perturbation_coverage",
+    "cross_topology",
+    "heterogeneous_weight_comparison",
+    "closed_candidate_comparison"
+  ],
+  "export_files_checked": 28,
+  "errorbar_calls_matching_current_figure_source": 136,
+  "selected_plotted_values_match_current": true,
+  "heterogeneous_summary_fields_compared": 738,
+  "main_figure_layout_audits_passed": 5,
+  "figure1_included": false,
+  "code_uploaded_to_github": false
+}

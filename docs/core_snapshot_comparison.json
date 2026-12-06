@@ -1,0 +1,62 @@
+{
+  "config.py": {
+    "main_benchmark": "2b69ff2ce1e18f06f87173c0df2fb4d88e309edc4afea2a69fdfb73377ce1eac",
+    "candidate_and_weight": "2b69ff2ce1e18f06f87173c0df2fb4d88e309edc4afea2a69fdfb73377ce1eac",
+    "sensitivity_and_topology": "2b69ff2ce1e18f06f87173c0df2fb4d88e309edc4afea2a69fdfb73377ce1eac"
+  },
+  "models.py": {
+    "main_benchmark": "77721aa518326ca205b7628f3554699185e49a50b3be1d74b5015b491d79698d",
+    "candidate_and_weight": "77721aa518326ca205b7628f3554699185e49a50b3be1d74b5015b491d79698d",
+    "sensitivity_and_topology": "77721aa518326ca205b7628f3554699185e49a50b3be1d74b5015b491d79698d"
+  },
+  "random_utils.py": {
+    "main_benchmark": "eae58f55f087ef15a3f3eb498c4113164539898ac7238f63e884a00730105ef7",
+    "candidate_and_weight": "eae58f55f087ef15a3f3eb498c4113164539898ac7238f63e884a00730105ef7",
+    "sensitivity_and_topology": "eae58f55f087ef15a3f3eb498c4113164539898ac7238f63e884a00730105ef7"
+  },
+  "meanfield.py": {
+    "main_benchmark": "b157b022a51003c193e6ac577d80e627a5040a856a89a6c03aa265f11b32751f",
+    "candidate_and_weight": "b157b022a51003c193e6ac577d80e627a5040a856a89a6c03aa265f11b32751f",
+    "sensitivity_and_topology": "b157b022a51003c193e6ac577d80e627a5040a856a89a6c03aa265f11b32751f"
+  },
+  "pair_stage.py": {
+    "main_benchmark": "53266f135a32ab3cef16a4db410cea21eea64ecc9955c54f960dca0fdfed4c60",
+    "candidate_and_weight": "53266f135a32ab3cef16a4db410cea21eea64ecc9955c54f960dca0fdfed4c60",
+    "sensitivity_and_topology": "53266f135a32ab3cef16a4db410cea21eea64ecc9955c54f960dca0fdfed4c60"
+  },
+  "regression.py": {
+    "main_benchmark": "3ac54ac1abb1fb79d79d5837ad0391c577805334db8a41069dd46d8a750134eb",
+    "candidate_and_weight": "3ac54ac1abb1fb79d79d5837ad0391c577805334db8a41069dd46d8a750134eb",
+    "sensitivity_and_topology": "3ac54ac1abb1fb79d79d5837ad0391c577805334db8a41069dd46d8a750134eb"
+  },
+  "rosr.py": {
+    "main_benchmark": "44237b0c3b24bcebc56315cd2a67ebf223e436eaaaf7f41869a15447c83967e9",
+    "candidate_and_weight": "44237b0c3b24bcebc56315cd2a67ebf223e436eaaaf7f41869a15447c83967e9",
+    "sensitivity_and_topology": "44237b0c3b24bcebc56315cd2a67ebf223e436eaaaf7f41869a15447c83967e9"
+  },
+  "signal_lasso_baseline.py": {
+    "main_benchmark": "e0304eb4574816fd79ae5a0e93df95570d75590157175e023012c78b632fe330",
+    "candidate_and_weight": "e0304eb4574816fd79ae5a0e93df95570d75590157175e023012c78b632fe330",
+    "sensitivity_and_topology": "e0304eb4574816fd79ae5a0e93df95570d75590157175e023012c78b632fe330"
+  },
+  "sindy_baseline.py": {
+    "main_benchmark": "b253d296278b5ae46d7faaf3de1d4c158c6152f25064982b8cdea2c6711047f0",
+    "candidate_and_weight": "b253d296278b5ae46d7faaf3de1d4c158c6152f25064982b8cdea2c6711047f0",
+    "sensitivity_and_topology": "b253d296278b5ae46d7faaf3de1d4c158c6152f25064982b8cdea2c6711047f0"
+  },
+  "steady_state.py": {
+    "main_benchmark": "41991cfacae3e517c7aaf4e44dc1a25c7453bbce52890240ac3ade137d692f3a",
+    "candidate_and_weight": "41991cfacae3e517c7aaf4e44dc1a25c7453bbce52890240ac3ade137d692f3a",
+    "sensitivity_and_topology": "41991cfacae3e517c7aaf4e44dc1a25c7453bbce52890240ac3ade137d692f3a"
+  },
+  "topology.py": {
+    "main_benchmark": "accf7b9b051c17a335f372875a247f5b9f51d545b06f968d9834d6ff6aa911e9",
+    "candidate_and_weight": "accf7b9b051c17a335f372875a247f5b9f51d545b06f968d9834d6ff6aa911e9",
+    "sensitivity_and_topology": "accf7b9b051c17a335f372875a247f5b9f51d545b06f968d9834d6ff6aa911e9"
+  },
+  "paper_suite.py": {
+    "main_benchmark": "1534309eb8679a1807b6ef339a3570b4030f77994e9c5b73c52619829d7b0cfd",
+    "candidate_and_weight": "1534309eb8679a1807b6ef339a3570b4030f77994e9c5b73c52619829d7b0cfd",
+    "sensitivity_and_topology": "1534309eb8679a1807b6ef339a3570b4030f77994e9c5b73c52619829d7b0cfd"
+  }
+}

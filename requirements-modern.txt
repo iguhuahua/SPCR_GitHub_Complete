@@ -1,0 +1,7 @@
+# Candidate/heterogeneous archive: Python 3.12.7, NumPy 1.26.4, SciPy 1.13.1.
+# NetworkX follows the distributed archive; pandas pin is a packaging choice,
+# not a recorded historical version. Cross-environment bitwise equality is not promised.
+numpy==1.26.4
+scipy==1.13.1
+networkx==3.4.2
+pandas==2.2.3

@@ -1,0 +1,14 @@
+{
+  "representative_cases": 4,
+  "case_method_records": 14,
+  "all_selected_cases_passed": true,
+  "measured_data_API_passed": true,
+  "maximum_metric_absolute_difference": 6.209965519587968e-08,
+  "maximum_coefficient_absolute_difference": 1.246517110364831e-08,
+  "full_experiment_suite_rerun": false,
+  "source_fingerprints": {
+    "main": "f57b78dc57729189674e3940b9e7dd5f0738c774426650d9d7f653c914c5eb0f",
+    "extended": "f57b78dc57729189674e3940b9e7dd5f0738c774426650d9d7f653c914c5eb0f",
+    "candidate_weight": "f57b78dc57729189674e3940b9e7dd5f0738c774426650d9d7f653c914c5eb0f"
+  }
+}
