@@ -26,9 +26,13 @@ Empirical data supply topology. The response dynamics, baselines, coefficients
 and applied inputs in this paper are simulated; these are not measured biological
 or social response trajectories.
 
-This is a private preparation package. The source archive did not provide a
-separate redistribution-license notice for the bundled high-school representation.
-Its upstream representation/provenance and redistribution terms still need to be
-resolved before a public GitHub release. No code license selected later should
-be assumed to grant rights to third-party data. The original citation is retained
-and no dataset license has been invented.
+Data license and attribution: the cited Mastrandrea et al. article is distributed
+under the Creative Commons Attribution 4.0 International (CC BY 4.0) license and
+states that all underlying data are available in the article and its Supporting
+Information. The bundled event-incidence representation is used as a network
+backbone; the response dynamics and inputs are simulated. Please cite the source
+article when using the data. This data license is separate from the license for
+the SPCR source code.
+
+- Source article: https://doi.org/10.1371/journal.pone.0136497
+- Article license: https://creativecommons.org/licenses/by/4.0/
