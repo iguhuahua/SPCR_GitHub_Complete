@@ -8,7 +8,7 @@ from matplotlib.lines import Line2D
 from matplotlib.colors import LogNorm
 from matplotlib.ticker import MaxNLocator
 from scipy.stats import t
-import original_figure_style as fs
+import figure_style as fs
 TOPOLOGIES=fs.TOPOLOGIES
 TOPOLOGY_MARKERS=fs.TOPOLOGY_MARKERS
 def finite(values):

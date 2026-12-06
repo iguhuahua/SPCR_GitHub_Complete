@@ -88,7 +88,7 @@ def record(fig,panel,key,x,mean,half):
 
 
 def make_main():
-    import original_figure_style as fs
+    import figure_style as fs
     import reference_equal_panels as layout
     fs.apply_style();plt.rcParams.update({'savefig.bbox':None,'pdf.fonttype':42,'svg.fonttype':'path'})
     fig,axes=layout.create_equal_panel_axes();fig._name='main_recovery'
@@ -134,7 +134,7 @@ def make_calibration():
     import reference_parameter_panels as par
     import reference_feedback_panels as feed
     import reference_equal_panels as layout
-    import original_figure_style as fs
+    import figure_style as fs
     fs.apply_style()
     plt.rcParams.update({'savefig.bbox':None,'pdf.fonttype':42,'svg.fonttype':'path'})
     fig,axes=layout.create_equal_panel_axes()

@@ -47,7 +47,7 @@
   {
     "path": "docs/source_provenance.json",
     "bytes": 8160,
-    "sha256": "ee015d89deaedbca709080b000e774d237be5af743480d46ce27474037778ed7"
+    "sha256": "11e52d25aa0de6b6c984aaa677e5b0a13e58cb29acff0fd953cb19ec2306c0f5"
   },
   {
     "path": "docs/VALIDATION.md",
@@ -56,8 +56,8 @@
   },
   {
     "path": "plots/README.md",
-    "bytes": 2272,
-    "sha256": "a43f3e423a3f32b26ff58776e118ed954b38162380ccb7f7f39ed64145f02b38"
+    "bytes": 1780,
+    "sha256": "913331a16fe4f4253f123c025f9ac375cc2acba3b0d350921a3bad1ba9bcd61d"
   },
   {
     "path": "plots/source/candidate_plots.py",
@@ -85,49 +85,44 @@
     "sha256": "c34fa4f05762f422e6793003913e93700045e2cfdf72fee70781cd8240de7cec"
   },
   {
-    "path": "plots/source/original_figure_style.py",
-    "bytes": 3702,
-    "sha256": "9dd0d8023c9f5889b0499feda09ffe86e22cb520c155fc024c8e66c65a57565b"
-  },
-  {
     "path": "plots/source/redraw_readable.py",
     "bytes": 14415,
     "sha256": "2159967d6e15fc41431eff271a50450d10e2ac1f5fa447c94faeb855870ba860"
   },
   {
     "path": "plots/source/reference_equal_panels.py",
-    "bytes": 2608,
-    "sha256": "53a38bfe660fe322b41e37846f25d2b0ee96ffa93126aac4d7e80f75b2bf43d9"
+    "bytes": 2599,
+    "sha256": "0edf2e1cf4a842adc0a8cdcf3561a86d6341034d9662a53e0f59ef2869e78cf4"
   },
   {
     "path": "plots/source/reference_feedback_panels.py",
-    "bytes": 5139,
-    "sha256": "4611b88d13bc10cb1a937485fe91ae6afdf9e8c2ebc8e77ff0840a459d3d99f2"
+    "bytes": 5130,
+    "sha256": "fc66d3d563877f16ac5a98aae1b59cadbf4a3556961e86d8930d86781c8379b6"
   },
   {
     "path": "plots/source/reference_parameter_panels.py",
-    "bytes": 8197,
-    "sha256": "999c88b2e7c8b846149af5df15756eacd251a7b346a7b0ba0572b1ccb2382a44"
+    "bytes": 8188,
+    "sha256": "8823e9eb6e89d679281b35372ee04f5d79473ab4e38b8ea902a4b4001a474700"
   },
   {
     "path": "plots/source/selected.py",
-    "bytes": 11701,
-    "sha256": "d537c1bf426b64f941c6323eeffde5725b04b6bd94cb7c7cad915e9fd187ba5c"
+    "bytes": 11683,
+    "sha256": "fb32140fb1360237694d0b0c6a54e6ea587d1562117f18ff9c9cbc3dba8a8c90"
   },
   {
     "path": "pyproject.toml",
-    "bytes": 440,
-    "sha256": "1a7df8400be77e39176280c852be62027c11f56410f04ce2f68772e4887b69a2"
+    "bytes": 418,
+    "sha256": "9fb9060b7250b4e37bb840c65f2596be63849dfdfe888e8cd659973797ff803a"
   },
   {
     "path": "README.md",
-    "bytes": 7575,
-    "sha256": "0cdc9ce62db1724d5a96f45413a5874705c143ef0de6494fcaa85c7a751fb025"
+    "bytes": 4890,
+    "sha256": "af7b1ac2f89678373f68defd716b50fc332625394a1c849f4d48aa39302f99b3"
   },
   {
     "path": "README_zh-CN.md",
-    "bytes": 3430,
-    "sha256": "b3db491b4788b2790d42fe1c6472dbb6a967abdea826af681c56fc35dc162b9e"
+    "bytes": 4582,
+    "sha256": "c04ee0fb6afd1170452469b560dff34f8dc33515ecb49162318979771fd374c9"
   },
   {
     "path": "reference/candidate_weight_tables/paired_differences_95ci.csv",
@@ -3991,8 +3986,8 @@
   },
   {
     "path": "src/spcr/paper_suite.py",
-    "bytes": 38199,
-    "sha256": "410500ee23b44b105ade240f4b31e10ae9cddf3487003eee6bf5ba5a3f40ff78"
+    "bytes": 37940,
+    "sha256": "d21617500749bbaf2c9d1e9bd30fd316cea9b9690d9bcfe14e0125c79e7b8aeb"
   },
   {
     "path": "src/spcr/random_utils.py",

@@ -1,72 +1,160 @@
-# SPCR 完整实验代码与绘图
+# SPCR 操作说明
 
-作者：Ziyi Wei、Dongli Duan。
+[English instructions](README.md)
 
-本包基于之前最完整的版本，保留 SPCR 方法、全部实验入口、数据生成、实验配置、
-随机种子、对照方法、参考结果和验证记录，并增加实验绘图代码。对应当前正文 14 页、
-补充材料 4 页。Figure 1 的机制图、源文件和制作代码均不包含。
-目前仅整理文件，尚未上传 GitHub，暂未选择许可证。
+以下命令均在仓库根目录运行。
 
-## 安装与绘图
+## 下载与安装
 
-推荐在独立环境使用 Python 3.8：
+```sh
+git clone https://github.com/iguhuahua/SPCR_GitHub_Complete.git
+cd SPCR_GitHub_Complete
+python -m venv .venv
+```
+
+Windows PowerShell 激活环境：
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Linux/macOS 激活环境：
+
+```sh
+source .venv/bin/activate
+```
+
+使用 Python 3.8 安装运行和绘图依赖：
 
 ```sh
 python -m pip install -r requirements-main.txt
 python -m pip install -r requirements-plot.txt
 python -m pip install -e . --no-deps
-python tools/plot_experiments.py --output runs/reference_plots
 ```
 
-最后一条命令只汇总已有记录并绘图，不重新拟合，输出在 `runs/reference_plots/figures/`。
+候选规则与异质系数实验可另建 Python 3.12 环境，使用 `requirements-modern.txt`
+替代 `requirements-main.txt`。绘图使用上述 Python 3.8 环境。
+已记录的环境版本见 [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md)。
 
-| 当前稿件内容 | 输出文件名（不含扩展名） |
-| --- | --- |
-| 正文图 2：整体重构对比 | `main_recovery` |
-| 正文图 3：参数校准、轨迹与反馈 | `parameter_structure_feedback` |
-| 正文图 4：噪声与样本量曲线 | `noise_sample_size` |
-| 正文图 5：输入覆盖率曲线 | `perturbation_coverage` |
-| 正文图 6：多拓扑与经验骨架对比 | `cross_topology` |
-| 补充图 S1：异质系数对比 | `heterogeneous_weight_comparison` |
-| 正文表 II 的可选可视化 | `closed_candidate_comparison` |
-
-每张图输出 PDF、SVG、预览 PNG 和 600 dpi PNG。最后一项是实验表格的辅助可视化，
-不是正文新增编号图。详细输入表及命令见 `plots/README.md`。
-
-## 重跑实验后绘图
-
-```sh
-python tools/run_from_source.py run main --workers 4 --output runs/raw/main
-python tools/run_from_source.py run extended --workers 4 --output runs/raw/extended
-python tools/run_from_source.py run candidate-weight --workers 4 --output runs/raw/candidate_weight
-python tools/plot_experiments.py --input-root runs/raw --output runs/recomputed_plots
-```
-
-完整实验较耗时，绘图命令本身不启动实验。也可使用已经汇总的 CSV 表：
-
-```sh
-python tools/run_from_source.py summarize --input-root runs/raw --output runs/recomputed_tables
-python tools/plot_experiments.py --tables runs/recomputed_tables --output runs/plots_from_tables
-```
-
-单案例结果不足以绘制十次重复的完整统计图。异质系数归档使用不同版本环境，
-具体见英文 README、`requirements-modern.txt` 和 `docs/REPRODUCIBILITY.md`。
-
-## 检查与方法接口
+## 检查安装
 
 ```sh
 python tools/verify_package.py
-python tools/run_from_source.py check
-python tools/run_from_source.py run main --smoke --workers 1 --output runs/smoke/main
+python -m spcr check
 ```
 
-第一条检查代码和归档记录；第二条检查小规模前向方程及指标；第三条运行一个论文规模案例。
-此前四个代表案例及测量数据接口验证见 `docs/VALIDATION.md`。新增绘图检查范围见
-`docs/PLOTTING_VALIDATION.md`。添加绘图不等于重新跑完全部实验。
+第一条检查文件哈希、Python 语法和参考结果记录；第二条运行小规模模型与指标一致性检查。
 
-完整推断接口为 `from spcr import reconstruct`，输入为同形状的稳态状态矩阵 X
-和已知输入矩阵 U，不需要真实支撑或参数。系数顺序见英文 README。
+## 使用已有结果绘图
 
-方法假定动力学形式已知，候选库依赖两两骨架；默认三轮是迭代预算，达到上限不代表收敛。
-部分联合系数更新使用缩放岭回归后正部截断，不是精确约束 NNLS。
-数据来源与授权信息见 `docs/DATA.md`。
+```sh
+python tools/plot_experiments.py --output runs/reference_plots
+```
+
+该命令只汇总已有结果并绘图，不重新运行推断。
+输出目录为 `runs/reference_plots/figures/`。
+
+| 图形内容 | 输出文件名（不含扩展名） |
+| --- | --- |
+| 重构效果对比 | `main_recovery` |
+| 参数校准与反馈 | `parameter_structure_feedback` |
+| 噪声与样本量 | `noise_sample_size` |
+| 输入覆盖率 | `perturbation_coverage` |
+| 不同拓扑对比 | `cross_topology` |
+| 异质系数对比 | `heterogeneous_weight_comparison` |
+| 候选规则对比 | `closed_candidate_comparison` |
+
+每张图输出 PDF、SVG、预览 PNG 和 600 dpi PNG。
+
+## 运行实验
+
+先运行一个案例：
+
+```sh
+python -m spcr run main --smoke --workers 1 --output runs/smoke/main
+```
+
+该命令运行一个 `N=50, M=300` 案例，可能需要数分钟。
+
+运行完整实验：
+
+```sh
+python -m spcr run main --workers 4 --output runs/raw/main
+python -m spcr run extended --workers 4 --output runs/raw/extended
+python -m spcr run candidate-weight --workers 4 --output runs/raw/candidate_weight
+```
+
+三组实验分别包含 30、650 和 60 个案例，使用随机种子 2026–2035。
+完整运行比单案例耗时更长。修改源码或依赖版本后，请使用新的输出目录。
+
+也可以只运行指定的扩展案例：
+
+```sh
+python -m spcr run extended --cases cross_BA_2026 --workers 1 --output runs/selected/extended
+```
+
+扩展实验还支持 `--kind sweep`、`--kind calibration` 和 `--kind cross`。
+
+## 汇总新结果并绘图
+
+三组实验均完成后：
+
+```sh
+python -m spcr summarize --input-root runs/raw --output runs/recomputed_tables
+python tools/plot_experiments.py --tables runs/recomputed_tables --output runs/recomputed_plots
+```
+
+也可用一条命令完成汇总和绘图：
+
+```sh
+python tools/plot_experiments.py --input-root runs/raw --output runs/recomputed_plots
+```
+
+完整统计图需要完整结果集，单案例结果不足以绘制全部图形。
+如仅需汇总仓库内的参考结果：
+
+```sh
+python -m spcr summarize --output runs/reference_tables
+```
+
+## 使用自己的数据
+
+```python
+import numpy as np
+from spcr import reconstruct
+
+X = np.load("states.npy")  # 非负状态矩阵，形状为（观测数，节点数）
+U = np.load("inputs.npy")  # 已知输入矩阵，与 X 形状一致
+result = reconstruct(X, U)
+edges = result["edges"]
+triples = result["triples"]
+coefficients = result["coefficients"]
+```
+
+系数向量依次包含 `N` 个节点基线、共享自抑制参数 `B`、按 `edges` 排列的二阶系数，
+以及按 `triples` 排列的三阶系数。接口不需要输入真实支撑或真实系数。
+
+## 运行代表案例回归检查
+
+```sh
+python tools/representative_check.py
+```
+
+该命令重跑四个代表案例，与参考记录比较，并检查测量数据接口；不运行全部实验。
+
+## 目录说明
+
+| 路径 | 内容 |
+| --- | --- |
+| `src/spcr/` | 重构接口与实验命令 |
+| `data/` | 随包输入数据 |
+| `reference/` | 参考结果与数值表格 |
+| `plots/source/` | 绘图代码与统一样式 |
+| `tools/` | 绘图、完整性和回归检查工具 |
+| `validation/` | 已保存的验证报告 |
+| `docs/` | 配置、复现和数据来源说明 |
+| `runs/` | 运行时生成的结果，不纳入版本控制 |
+
+如只安装依赖、不执行可编辑安装，可将上述命令中的 `python -m spcr`
+替换为 `python tools/run_from_source.py`。
+数据来源见 [docs/DATA.md](docs/DATA.md)。

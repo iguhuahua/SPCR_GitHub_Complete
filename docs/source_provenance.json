@@ -69,7 +69,7 @@
     "source": "main_benchmark/homf_rosr/paper_suite.py",
     "source_sha256": "1534309eb8679a1807b6ef339a3570b4030f77994e9c5b73c52619829d7b0cfd",
     "destination": "src/spcr/paper_suite.py",
-    "packaged_sha256": "410500ee23b44b105ade240f4b31e10ae9cddf3487003eee6bf5ba5a3f40ff78"
+    "packaged_sha256": "d21617500749bbaf2c9d1e9bd30fd316cea9b9690d9bcfe14e0125c79e7b8aeb"
   },
   {
     "source": "main_benchmark/environment.json",

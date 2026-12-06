@@ -426,6 +426,15 @@ def _solve_joint_nnls(
     }
 
 
+def _descending_rank(values: np.ndarray) -> np.ndarray:
+    """Return stable descending rank scores for support selection."""
+    values = np.asarray(values, dtype=float)
+    order = np.argsort(-values, kind="stable")
+    ranks = np.empty(len(values), dtype=float)
+    ranks[order] = np.linspace(1.0, 0.0, len(values), endpoint=False)
+    return ranks
+
+
 def _joint_nnls_balanced(
     X: np.ndarray,
     U: np.ndarray,
@@ -468,14 +477,7 @@ def _joint_nnls_balanced(
     ])
     triplet_partial_scores = _partial_feature_scores(X, residual_matrix, shortlist)
 
-    def rank(values):
-        values = np.asarray(values, dtype=float)
-        order = np.argsort(-values, kind="stable")
-        ranks = np.empty(len(values), dtype=float)
-        ranks[order] = np.linspace(1.0, 0.0, len(values), endpoint=False)
-        return ranks
-
-    triplet_scores = 0.70 * rank(triplet_partial_scores) + 0.30 * rank(triplet_coeff_scores)
+    triplet_scores = 0.70 * _descending_rank(triplet_partial_scores) + 0.30 * _descending_rank(triplet_coeff_scores)
     pair_count = min(len(edge_pool), max(3, 2 * n))
     triplet_count = min(
         len(shortlist), max(3, int(round(float(triplet_support_factor) * n)))
@@ -638,15 +640,6 @@ def _strict_joint_signal_lasso(
         triplet_partial_scores = _partial_feature_scores(
             X, residual_matrix, shortlist
         )
-
-        def _descending_rank(values: np.ndarray) -> np.ndarray:
-            values = np.asarray(values, dtype=float)
-            order = np.argsort(-values, kind="stable")
-            ranks = np.empty(len(values), dtype=float)
-            ranks[order] = np.linspace(
-                1.0, 0.0, len(values), endpoint=False
-            )
-            return ranks
 
         triplet_order = np.argsort(
             -(
